@@ -137,7 +137,7 @@ body {
   height: 31.35vw;
   max-width: 602px;
   max-height: 602px;
-  border: 1px dotted #A0A4AB;
+  border: 1px dotted #a0a4ab;
   transform: translateY(-50%) rotate(45deg);
   pointer-events: none;
   z-index: 0;
@@ -163,7 +163,7 @@ body {
 .diamond {
   width: 30px;
   height: 30px;
-  border: 1px solid #1A1B1C;
+  border: 1px solid #1a1b1c;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -176,7 +176,7 @@ body {
   display: block;
   width: 9.43px;
   height: 10.89px;
-  background-color: #1A1B1C;
+  background-color: #1a1b1c;
   transform: rotate(-45deg);
 }
 
@@ -233,4 +233,146 @@ body {
   transition:
     opacity 650ms ease 0s,
     visibility 0s linear 650ms;
+}
+
+/* TESTING PAGE */
+
+.testing-page {
+  height: 100vh;
+  height: 100svh;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.testing-instruction {
+  position: absolute;
+  top: 60px;
+  left: 32px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  color: #1a1b1c;
+}
+
+.testing-content {
+  position: absolute;
+  width: min(100vw, 200svh);
+  aspect-ratio: 2 / 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* DECORATIVE RHOMBUSES */
+
+.testing-decoration {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 2px dotted #a0a4ab;
+  pointer-events: none;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.testing-decoration-inner {
+  width: 55.8svh;
+  height: 55.8svh;
+  opacity: 1;
+}
+
+.testing-decoration-middle {
+  width: 63.2svh;
+  height: 63.2svh;
+  opacity: 0.6;
+}
+
+.testing-decoration-outer {
+  width: 70.7svh;
+  height: 70.7svh;
+  opacity: 0.3;
+}
+
+.testing-input-container {
+  position: absolute;
+  top: 43.96%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testing-input-container label {
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #1A1B1C;
+  opacity: 0.4;
+}
+
+.testing-input-container input {
+  width: 7.7em;
+  max-width: 90vw;
+  border: none;
+  border-bottom: 1px solid #1a1b1c;
+  outline: none;
+  background: transparent;
+  text-align: center;
+  font-family: inherit;
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 64px;
+  letter-spacing: -0.07em;
+  color: #1a1b1c;
+  padding: 0 3px 0;
+  caret-color: #1a1b1c;
+}
+
+.testing-input-container input::placeholder {
+  color: #929292;
+  opacity: 1;
+}
+
+/* BACK BUTTON */
+
+.back-button {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: #1a1b1c;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.back-diamond {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #1a1b1c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+  transition: transform 400ms ease-in-out;
+}
+
+.back-triangle {
+  display: block;
+  width: 9.43px;
+  height: 10.89px;
+  background-color: #1a1b1c;
+  clip-path: polygon(100% 0, 0 50%, 100% 100%);
+  transform: rotate(-45deg);
+}
+
+.back-button:hover .back-diamond {
+  transform: rotate(45deg) scale(1.08);
 }
